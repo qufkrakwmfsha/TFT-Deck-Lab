@@ -1,0 +1,72 @@
+
+name: Update MetaTFT tiers
+
+on:
+  schedule:
+    - cron: '0 3,15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: metatft-tier-update
+  cancel-in-progress: false
+
+jobs:
+  update-tiers:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Playwright
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Fetch MetaTFT champion tiers and item icons
+        run: python scripts/fetch_metatft_tiers.py
+
+      - name: Commit updated tier data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/metatft_tiers.js
+          if git diff --cached --quiet; then
+            echo "No tier data changes."
+          else
+            git commit -m "chore: update MetaTFT unit tiers"
+            git push
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare website files
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/index.html
+          cp -r data/. _site/data/
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy updated website
+        id: deployment
+        uses: actions/deploy-pages@v4
