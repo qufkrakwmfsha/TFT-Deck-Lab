@@ -6,16 +6,16 @@ window.META_TFT_DATA = {
   "patch": "MetaTFT 기본 최신 패치",
   "queue": "Ranked",
   "windowDays": 3,
-  "updatedAt": "2026-12-06T12:51:32+00:00",
+  "updatedAt": "2026-12-06T13:01:29+00:00",
   "unitCount": 47,
   "popularItemUnitCount": 47,
   "units": {
     "Sona": {
       "tier": "S",
-      "avgPlace": 2.74,
+      "avgPlace": 2.75,
       "winRatePercent": 44.0,
       "pickRatePercent": 3.2,
-      "games": 40221,
+      "games": 40370,
       "popularItems": [
         {
           "name": "Adaptive Helm",
@@ -44,7 +44,7 @@ window.META_TFT_DATA = {
       "avgPlace": 2.79,
       "winRatePercent": 29.8,
       "pickRatePercent": 0.8,
-      "games": 9396,
+      "games": 9434,
       "popularItems": [
         {
           "name": "Sterak's Gage",
@@ -73,7 +73,7 @@ window.META_TFT_DATA = {
       "avgPlace": 3.09,
       "winRatePercent": 27.6,
       "pickRatePercent": 15.8,
-      "games": 196024,
+      "games": 196833,
       "popularItems": [
         {
           "name": "Sterak's Gage",
@@ -102,7 +102,7 @@ window.META_TFT_DATA = {
       "avgPlace": 3.35,
       "winRatePercent": 24.4,
       "pickRatePercent": 7.6,
-      "games": 94453,
+      "games": 94880,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -131,7 +131,7 @@ window.META_TFT_DATA = {
       "avgPlace": 3.71,
       "winRatePercent": 21.5,
       "pickRatePercent": 4.0,
-      "games": 49275,
+      "games": 49493,
       "popularItems": [
         {
           "name": "Spear of Shojin",
@@ -160,7 +160,7 @@ window.META_TFT_DATA = {
       "avgPlace": 3.82,
       "winRatePercent": 15.3,
       "pickRatePercent": 11.8,
-      "games": 145697,
+      "games": 146343,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -189,7 +189,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.0,
       "winRatePercent": 19.9,
       "pickRatePercent": 11.4,
-      "games": 141436,
+      "games": 142025,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -215,10 +215,10 @@ window.META_TFT_DATA = {
     },
     "Lee Sin": {
       "tier": "S",
-      "avgPlace": 4.06,
+      "avgPlace": 4.05,
       "winRatePercent": 17.8,
       "pickRatePercent": 2.0,
-      "games": 24339,
+      "games": 24447,
       "popularItems": [
         {
           "name": "Scroll of The Beast",
@@ -247,7 +247,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.15,
       "winRatePercent": 19.6,
       "pickRatePercent": 18.7,
-      "games": 231533,
+      "games": 232498,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -276,7 +276,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.18,
       "winRatePercent": 15.2,
       "pickRatePercent": 20.6,
-      "games": 255433,
+      "games": 256539,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -305,7 +305,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.19,
       "winRatePercent": 20.8,
       "pickRatePercent": 10.3,
-      "games": 127229,
+      "games": 127743,
       "popularItems": [
         {
           "name": "Morellonomicon",
@@ -334,7 +334,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.24,
       "winRatePercent": 19.2,
       "pickRatePercent": 11.0,
-      "games": 135810,
+      "games": 136378,
       "popularItems": [
         {
           "name": "Bloodthirster",
@@ -363,7 +363,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.27,
       "winRatePercent": 18.3,
       "pickRatePercent": 4.5,
-      "games": 56075,
+      "games": 56325,
       "popularItems": [
         {
           "name": "Thief's Gloves",
@@ -392,7 +392,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.28,
       "winRatePercent": 14.5,
       "pickRatePercent": 11.5,
-      "games": 142673,
+      "games": 143331,
       "popularItems": [
         {
           "name": "Infinity Edge",
@@ -421,7 +421,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.28,
       "winRatePercent": 18.8,
       "pickRatePercent": 9.6,
-      "games": 119381,
+      "games": 119923,
       "popularItems": [
         {
           "name": "Void Staff",
@@ -450,7 +450,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.29,
       "winRatePercent": 16.8,
       "pickRatePercent": 5.4,
-      "games": 66701,
+      "games": 67022,
       "popularItems": [
         {
           "name": "Spear of Shojin",
@@ -479,7 +479,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.3,
       "winRatePercent": 13.9,
       "pickRatePercent": 17.0,
-      "games": 210874,
+      "games": 211729,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -508,7 +508,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.3,
       "winRatePercent": 18.0,
       "pickRatePercent": 4.7,
-      "games": 58734,
+      "games": 58994,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -534,10 +534,10 @@ window.META_TFT_DATA = {
     },
     "Pyke": {
       "tier": "A",
-      "avgPlace": 4.31,
+      "avgPlace": 4.3,
       "winRatePercent": 10.6,
       "pickRatePercent": 17.4,
-      "games": 215475,
+      "games": 216356,
       "popularItems": [
         {
           "name": "Edge of Night",
@@ -565,8 +565,8 @@ window.META_TFT_DATA = {
       "tier": "A",
       "avgPlace": 4.31,
       "winRatePercent": 14.5,
-      "pickRatePercent": 11.8,
-      "games": 146698,
+      "pickRatePercent": 11.9,
+      "games": 147385,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -595,7 +595,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.33,
       "winRatePercent": 14.8,
       "pickRatePercent": 14.3,
-      "games": 176647,
+      "games": 177447,
       "popularItems": [
         {
           "name": "Morellonomicon",
@@ -624,7 +624,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.34,
       "winRatePercent": 12.5,
       "pickRatePercent": 12.1,
-      "games": 150001,
+      "games": 150651,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -653,7 +653,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.35,
       "winRatePercent": 13.3,
       "pickRatePercent": 26.7,
-      "games": 331115,
+      "games": 332547,
       "popularItems": [
         {
           "name": "Morellonomicon",
@@ -682,7 +682,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.36,
       "winRatePercent": 17.2,
       "pickRatePercent": 5.7,
-      "games": 70093,
+      "games": 70426,
       "popularItems": [
         {
           "name": "Infinity Edge",
@@ -706,41 +706,12 @@ window.META_TFT_DATA = {
         }
       ]
     },
-    "Aphelios": {
-      "tier": "A",
-      "avgPlace": 4.36,
-      "winRatePercent": 11.0,
-      "pickRatePercent": 2.4,
-      "games": 29140,
-      "popularItems": [
-        {
-          "name": "Guinsoo's Rageblade",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
-        },
-        {
-          "name": "Infinity Edge",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_infinityedge.png"
-        },
-        {
-          "name": "Last Whisper",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
-        },
-        {
-          "name": "Kraken's Fury",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_krakensfury.png"
-        },
-        {
-          "name": "Red Buff",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_redbuff.png"
-        }
-      ]
-    },
     "Gwen": {
       "tier": "A",
       "avgPlace": 4.36,
       "winRatePercent": 11.4,
       "pickRatePercent": 2.7,
-      "games": 33723,
+      "games": 33879,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -764,12 +735,41 @@ window.META_TFT_DATA = {
         }
       ]
     },
+    "Aphelios": {
+      "tier": "A",
+      "avgPlace": 4.36,
+      "winRatePercent": 11.0,
+      "pickRatePercent": 2.4,
+      "games": 29270,
+      "popularItems": [
+        {
+          "name": "Guinsoo's Rageblade",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
+        },
+        {
+          "name": "Infinity Edge",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_infinityedge.png"
+        },
+        {
+          "name": "Last Whisper",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
+        },
+        {
+          "name": "Kraken's Fury",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_krakensfury.png"
+        },
+        {
+          "name": "Red Buff",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_redbuff.png"
+        }
+      ]
+    },
     "Graves": {
       "tier": "A",
       "avgPlace": 4.36,
       "winRatePercent": 9.6,
       "pickRatePercent": 15.2,
-      "games": 188033,
+      "games": 188841,
       "popularItems": [
         {
           "name": "Hand Of Justice",
@@ -798,7 +798,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.36,
       "winRatePercent": 16.3,
       "pickRatePercent": 5.7,
-      "games": 69979,
+      "games": 70323,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -827,7 +827,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.37,
       "winRatePercent": 12.3,
       "pickRatePercent": 14.5,
-      "games": 179162,
+      "games": 179939,
       "popularItems": [
         {
           "name": "Thief's Gloves",
@@ -856,7 +856,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.38,
       "winRatePercent": 15.7,
       "pickRatePercent": 34.9,
-      "games": 431765,
+      "games": 433603,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -885,7 +885,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.38,
       "winRatePercent": 15.5,
       "pickRatePercent": 7.7,
-      "games": 95177,
+      "games": 95612,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -914,7 +914,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.38,
       "winRatePercent": 19.3,
       "pickRatePercent": 9.9,
-      "games": 122477,
+      "games": 122941,
       "popularItems": [
         {
           "name": "Infinity Edge",
@@ -943,7 +943,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.38,
       "winRatePercent": 12.3,
       "pickRatePercent": 15.5,
-      "games": 192223,
+      "games": 193051,
       "popularItems": [
         {
           "name": "Morellonomicon",
@@ -972,7 +972,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.39,
       "winRatePercent": 9.7,
       "pickRatePercent": 14.7,
-      "games": 182295,
+      "games": 183080,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -1001,7 +1001,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.4,
       "winRatePercent": 8.8,
       "pickRatePercent": 16.9,
-      "games": 209617,
+      "games": 210500,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -1030,7 +1030,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.41,
       "winRatePercent": 10.4,
       "pickRatePercent": 10.2,
-      "games": 125818,
+      "games": 126290,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -1057,9 +1057,9 @@ window.META_TFT_DATA = {
     "K'Sante": {
       "tier": "B",
       "avgPlace": 4.41,
-      "winRatePercent": 13.4,
+      "winRatePercent": 13.3,
       "pickRatePercent": 34.8,
-      "games": 430820,
+      "games": 432789,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -1088,7 +1088,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.42,
       "winRatePercent": 11.4,
       "pickRatePercent": 6.6,
-      "games": 81498,
+      "games": 81841,
       "popularItems": [
         {
           "name": "Spear of Shojin",
@@ -1117,7 +1117,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.43,
       "winRatePercent": 9.0,
       "pickRatePercent": 12.5,
-      "games": 155374,
+      "games": 156060,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -1146,7 +1146,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.43,
       "winRatePercent": 13.7,
       "pickRatePercent": 14.4,
-      "games": 177920,
+      "games": 178746,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -1175,7 +1175,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.44,
       "winRatePercent": 9.3,
       "pickRatePercent": 19.0,
-      "games": 235600,
+      "games": 236669,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -1204,7 +1204,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.46,
       "winRatePercent": 9.4,
       "pickRatePercent": 1.9,
-      "games": 23523,
+      "games": 23617,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -1233,7 +1233,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.46,
       "winRatePercent": 11.9,
       "pickRatePercent": 4.2,
-      "games": 52095,
+      "games": 52355,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -1262,7 +1262,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.47,
       "winRatePercent": 8.8,
       "pickRatePercent": 17.2,
-      "games": 213390,
+      "games": 214323,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -1291,7 +1291,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.47,
       "winRatePercent": 11.3,
       "pickRatePercent": 13.7,
-      "games": 169240,
+      "games": 169940,
       "popularItems": [
         {
           "name": "Infinity Edge",
@@ -1320,7 +1320,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.47,
       "winRatePercent": 8.6,
       "pickRatePercent": 3.3,
-      "games": 40859,
+      "games": 40993,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -1349,7 +1349,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.47,
       "winRatePercent": 14.2,
       "pickRatePercent": 37.3,
-      "games": 462454,
+      "games": 464423,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
