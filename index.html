@@ -29,9 +29,9 @@
 @media(max-width:560px){.board-and-items .board{grid-template-columns:repeat(3,minmax(0,1fr))}.role-grid{grid-template-columns:1fr 1fr}.role-item img,.role-item .item-fallback{width:35px;height:35px}}
 </style></head><body><div class="wrap">
 <header class="top"><div><div class="brand">TFT <span>DECK LAB</span></div><div class="sub">PRISMATIC TOUR · SET 19</div></div><div class="tag">PATCH 19.1b · RESPONSIVE</div></header>
-<section class="hero"><div><h1>콜라보 기반 덱 빌더</h1><p>이번 판의 콜라보 조합을 고르면, 소나를 포함한 3 콜라보 덱을 자동 탐색합니다. 메타 티어·시너지·기물 역할·보유 상징을 함께 평가해 실제 메타 덱에 가까운 구성을 탐색합니다.</p></div><span class="tag">SMART COMPOSITION</span></section>
+<section class="hero"><div><h1>콜라보 기반 덱 빌더</h1><p>콜라보 기물을 지정하면 해당 기물에 콜라보 특성을 추가하고, 소나를 포함한 3 콜라보 덱을 자동 구성합니다. 메타 티어·시너지·기물 역할·보유 상징을 함께 평가해 실제 메타 덱에 가까운 구성을 탐색합니다.</p></div><span class="tag">SMART COMPOSITION</span></section>
 <div class="layout"><main>
-<section class="panel"><div class="section-head"><h2>01 · 콜라보 기물 선택</h2><span class="pill on">소나 필수</span></div><div class="smallnote">콜라보 기물을 코스트별로 모아뒀습니다. 이번 판에 사용할 콜라보 기물을 선택하세요. 선택한 기물은 선호도로 반영하며, 서로 다른 조합의 기물을 골라도 전체 조합을 탐색합니다.</div><input id="collabSearch" class="search" placeholder="한국어 또는 영문 기물 검색…"><div id="combos" class="collab-groups"></div><div id="comboInfo" class="smallnote" style="margin-top:10px"></div><div class="smallnote">선택한 콜라보 기물은 우선순위로만 반영합니다. 모두 넣을 필요는 없으며, 소나를 포함해 콜라보 3 활성화에 필요한 기물만 선택합니다.</div></section>
+<section class="panel"><div class="section-head"><h2>01 · 콜라보 기물 선택</h2><span class="pill on">소나 필수</span></div><div class="smallnote">콜라보 기물을 코스트별로 모아뒀습니다. 이번 판에 사용할 콜라보 기물을 선택하세요. 선택한 기물에는 콜라보 특성을 직접 부여하고 덱에 반드시 포함합니다.</div><input id="collabSearch" class="search" placeholder="한국어 또는 영문 기물 검색…"><div id="combos" class="collab-groups"></div><div id="comboInfo" class="smallnote" style="margin-top:10px"></div><div class="smallnote">지정한 콜라보 기물은 덱에 반드시 포함되며, 각 기물의 기존 특성에 콜라보가 추가됩니다. 소나와 함께 최소 3 콜라보를 활성화합니다.</div></section>
 <section class="panel" style="margin-top:16px"><div class="section-head"><h2>02 · 추천 조건</h2><span class="pill">기본값 적용</span></div><div class="selectrow"><label class="field">덱 인원 <select id="boardSize"><option value="10" selected>10명</option><option value="11">11명</option><option value="12">12명</option></select></label><span class="pill">저코스트 2~3명 자동 조절</span><span class="pill">해금 기물 자동 활용</span></div><div class="notice">소나는 레벨 10에서만 사용할 수 있으며 항상 덱에 포함됩니다. 해금 기물은 별도 제한 없이 추천 후보에 포함하고, 저코스트 기물은 덱의 균형에 따라 2~3명 정도로 자동 조절합니다.</div><div class="actions"><button class="primary" id="generate">✦ 최적 덱 생성</button><button class="ghost" id="reset">초기화</button></div></section>
 <section class="panel" style="margin-top:16px"><div class="section-head"><h2>03 · 보유 상징 입력</h2><span class="pill">추천 계산 반영</span></div><div class="selectrow"><select id="emblemSelect" class="search" style="margin:0;flex:1"><option value="">상징 선택</option></select><button id="addEmblem">상징 추가</button></div><div id="emblemList" class="smallnote" style="margin-top:9px"></div></section>
 <section class="panel" style="margin-top:16px"><div class="section-head"><h2>04 · 반드시 넣을 기물</h2><span id="count" class="pill">0명 지정</span></div><input id="search" class="search" placeholder="한국어 또는 영문 기물 검색…"><div class="filters" id="costFilters"><button class="active" data-cost="all">전체</button><button data-cost="1">1코</button><button data-cost="2">2코</button><button data-cost="3">3코</button><button data-cost="4">4코</button><button data-cost="5">5코</button><button data-cost="7">7코</button></div><div id="roster" class="roster"></div><div class="smallnote" style="margin-top:10px">기물 카드를 탭하면 반드시 포함할 기물을 지정합니다. 해금 기물도 자동으로 추천 후보에 포함됩니다. 소나는 필수입니다.</div></section>
@@ -54,31 +54,54 @@ const KOREAN_NAMES = {
   "Akali (K/DA)":"아칼리(K/DA)", "Akali (True Damage)":"아칼리(트루 데미지)", "Aphelios":"아펠리오스", "Dr. Mundo":"문도 박사", "Gwen":"그웬", "Janna":"잔나", "Lee Sin":"리 신", "Miss Fortune":"미스 포츈", "Mordekaiser":"모데카이저", "Nidalee":"니달리", "Nunu & Willump":"누누와 윌럼프", "Pyke":"파이크", "Rell":"렐", "Taliyah":"탈리야", "Teemo":"티모", "Twisted Fate":"트위스티드 페이트", "Vi":"바이", "Vladimir":"블라디미르", "Zeri":"제리", "Baron Nashor":"내셔 남작", "Rakan":"라칸", "Smeech":"스미치", "Sona":"소나"
 };
 const displayName = name => KOREAN_NAMES[name] || name;
-const displayUnlock = text => Object.entries(KOREAN_NAMES).sort((a,b)=>b[0].length-a[0].length).reduce((out,[en,ko])=>out.replaceAll(en,ko),text);
+const TRAIT_KO = {
+  "Arcanist":"비전 마법사", "Beach Pop":"비치 팝", "Bodyguard":"경호대", "Choreographer":"안무가", "Classical":"클래식", "EDM":"EDM", "Encore":"앙코르", "Frontman":"프론트맨", "Gu Feng":"고풍", "Heartsteel":"강철심장", "Hitmaker":"히트메이커", "Hyperpop":"하이퍼팝", "Illbeats":"일비츠", "Ionic Spark":"이온 스파크", "Jazz":"재즈", "Juggernaut":"거대 괴수", "K/DA":"K/DA", "Manager":"매니저", "Pentakill":"펜타킬", "Prodigy":"신동", "R&B":"R&B", "Renegade":"반항아", "Rock":"록", "Slayer":"학살자", "Swiftstriker":"신속 타격대", "Trickshot":"명사수", "True Damage":"트루 데미지", "Collab":"콜라보",
+  "8-Bit":"8비트", "Beat Master":"비트 마스터", "Boy Band":"보이 밴드", "Composer":"작곡가", "Country":"컨트리", "Disco":"디스코", "Emo":"이모", "Freestyle":"프리스타일", "Goth":"고스", "Hype Man":"하이프 맨", "Indie":"인디", "Mariachi":"마리아치", "Melodic Heart":"멜로딕 하트", "One Monster Band":"원 몬스터 밴드", "Producer":"프로듀서", "Record Mogul":"레코드 거물", "Synthwave":"신스웨이브", "Tango":"탱고", "Windblessed":"바람의 축복"
+};
+const traitDisplayName = name => TRAIT_KO[name] || name;
+const displayUnitTraits = name => {
+  const traits = [...(byName[name]?.traits || [])];
+  if (collabAssigned.has(name) && !traits.includes("Collab")) traits.push("Collab");
+  return traits.map(traitDisplayName).join(" · ");
+};
+
+const displayUnlock = text => {
+  let out = Object.entries(KOREAN_NAMES).sort((a,b)=>b[0].length-a[0].length).reduce((v,[en,ko])=>v.replaceAll(en,ko),text);
+  return Object.entries(TRAIT_KO).sort((a,b)=>b[0].length-a[0].length).reduce((v,[en,ko])=>v.replaceAll(en,ko),out);
+};
 
 const collabUnits=[...new Set(DATA.combos.flat())];
 let collabQuery="";
 const META_TFT_DATA = window.META_TFT_DATA || {units:{}, updatedAt:null, patch:"not synced"};
 const META_TFT_UNITS = META_TFT_DATA.units || {};
 const DEFAULT_TIERS = Object.fromEntries(DATA.units.map(u=>[u.name, META_TFT_UNITS[u.name]?.tier || "B"]));
-let selected=["Sona"], mustHave=new Set(), collabPicks=new Set(), emblemCounts={}, comboIndex=0, filter="all", query="", tiers={...DEFAULT_TIERS};
+let selected=["Sona"], mustHave=new Set(), collabPicks=new Set(), collabAssigned=new Set(), emblemCounts={}, comboIndex=0, filter="all", query="", tiers={...DEFAULT_TIERS};
 const $=id=>document.getElementById(id);
 const tierValue=t=>({S:5,A:4,B:3,C:2,D:1}[t]||3);
-function renderEmblems(){let opts=Object.keys(DATA.thresholds).filter(t=>t!=="Collab").sort();$("emblemSelect").innerHTML='<option value="">상징 선택</option>'+opts.map(t=>`<option value="${t}">${t}</option>`).join("");$("emblemList").innerHTML=Object.keys(emblemCounts).length?Object.entries(emblemCounts).map(([t,n])=>`<button class="pill on" data-emblem="${t}">${t} ×${n}　×</button>`).join(""):"보유한 상징을 추가하면 해당 특성 인원수에 반영합니다.";$("emblemList").querySelectorAll("[data-emblem]").forEach(b=>b.onclick=()=>{let t=b.dataset.emblem;if(emblemCounts[t]>1)emblemCounts[t]--;else delete emblemCounts[t];renderEmblems();renderBoard();});}
+function renderEmblems(){let opts=Object.keys(DATA.thresholds).filter(t=>t!=="Collab").sort();$("emblemSelect").innerHTML='<option value="">상징 선택</option>'+opts.map(t=>`<option value="${t}">${traitDisplayName(t)}</option>`).join("");$("emblemList").innerHTML=Object.keys(emblemCounts).length?Object.entries(emblemCounts).map(([t,n])=>`<button class="pill on" data-emblem="${t}">${traitDisplayName(t)} ×${n}　×</button>`).join(""):"보유한 상징을 추가하면 해당 특성 인원수에 반영합니다.";$("emblemList").querySelectorAll("[data-emblem]").forEach(b=>b.onclick=()=>{let t=b.dataset.emblem;if(emblemCounts[t]>1)emblemCounts[t]--;else delete emblemCounts[t];renderEmblems();renderBoard();});}
 $("addEmblem").onclick=()=>{let t=$("emblemSelect").value;if(!t)return;emblemCounts[t]=(emblemCounts[t]||0)+1;renderEmblems();renderBoard();};
-function compatibleCombos(){return DATA.combos.map((members,index)=>({members,index}));}
-function renderCombos(){let visible=collabUnits.filter(n=>(n.toLowerCase().includes(collabQuery.toLowerCase())||displayName(n).includes(collabQuery))).sort((a,b)=>byName[a].cost-byName[b].cost||a.localeCompare(b));let costs=[...new Set(visible.map(n=>byName[n].cost))].sort((a,b)=>a-b);$("combos").innerHTML=costs.map(cost=>`<div class="collab-group"><h3>${cost}코스트</h3><div class="collab-units">${visible.filter(n=>byName[n].cost===cost).map(n=>`<button class="collab-unit ${collabPicks.has(n)?'active':''}" data-collab="${n}"><span class="cost">${cost}코</span>${displayName(n)}<small>MetaTFT ${tiers[n]||"B"}티어 · ${byName[n].traits.join(' · ')}</small></button>`).join('')}</div></div>`).join("")||'<div class="empty">검색 결과가 없습니다.</div>';
-$("combos").querySelectorAll("[data-collab]").forEach(b=>b.onclick=()=>{let n=b.dataset.collab;if(collabPicks.has(n))collabPicks.delete(n);else collabPicks.add(n);renderCombos();});let compatible=compatibleCombos();$("comboInfo").innerHTML=`선호 콜라보 기물: <b>${collabPicks.size}명</b> · 탐색 대상 조합: <b>${compatible.length}개</b> <span class="pill on">+ Sona (필수)</span>`;}
+function compatibleCombos(){return [{members:collabUnits,index:0}];}
+function renderCombos(){let visible=collabUnits.filter(n=>(n.toLowerCase().includes(collabQuery.toLowerCase())||displayName(n).includes(collabQuery))).sort((a,b)=>byName[a].cost-byName[b].cost||a.localeCompare(b));let costs=[...new Set(visible.map(n=>byName[n].cost))].sort((a,b)=>a-b);$("combos").innerHTML=costs.map(cost=>`<div class="collab-group"><h3>${cost}코스트</h3><div class="collab-units">${visible.filter(n=>byName[n].cost===cost).map(n=>`<button class="collab-unit ${collabPicks.has(n)?'active':''}" data-collab="${n}"><span class="cost">${cost}코</span>${displayName(n)}<small>MetaTFT ${tiers[n]||"B"}티어 · ${displayUnitTraits(n)}</small></button>`).join('')}</div></div>`).join("")||'<div class="empty">검색 결과가 없습니다.</div>';
+$("combos").querySelectorAll("[data-collab]").forEach(b=>b.onclick=()=>{let n=b.dataset.collab;if(collabPicks.has(n))collabPicks.delete(n);else collabPicks.add(n);renderCombos();});let compatible=compatibleCombos();$("comboInfo").innerHTML=`선호 콜라보 기물: <b>${collabPicks.size}명</b> · 콜라보 후보: <b>${collabUnits.length}명</b> <span class="pill on">+ Sona (필수)</span>`;}
 
 function isUnlock(u){return !!u.unlock}
-function renderRoster(){let arr=DATA.units.filter(u=>(filter==="all"||u.cost===+filter)&&(u.name.toLowerCase().includes(query.toLowerCase())||displayName(u.name).includes(query)));$("roster").innerHTML=arr.map(u=>`<button class="unit ${mustHave.has(u.name)?'selected':''}" data-name="${u.name}"><span class="cost">${u.cost}코</span>${isUnlock(u)?'<span class="unlock">해금</span>':''}<span class="name">${displayName(u.name)}</span><span class="meta">MetaTFT ${tiers[u.name]||"B"}티어 · ${u.traits.join(" · ")}</span></button>`).join("");$("roster").querySelectorAll("button").forEach(b=>b.onclick=()=>toggle(b.dataset.name));$("count").textContent=mustHave.size+"명 지정";}
+function renderRoster(){let arr=DATA.units.filter(u=>(filter==="all"||u.cost===+filter)&&(u.name.toLowerCase().includes(query.toLowerCase())||displayName(u.name).includes(query)));$("roster").innerHTML=arr.map(u=>`<button class="unit ${mustHave.has(u.name)?'selected':''}" data-name="${u.name}"><span class="cost">${u.cost}코</span>${isUnlock(u)?'<span class="unlock">해금</span>':''}<span class="name">${displayName(u.name)}</span><span class="meta">MetaTFT ${tiers[u.name]||"B"}티어 · ${displayUnitTraits(u.name)}</span></button>`).join("");$("roster").querySelectorAll("button").forEach(b=>b.onclick=()=>toggle(b.dataset.name));$("count").textContent=mustHave.size+"명 지정";}
 function toggle(name){if(name==="Sona")return;if(mustHave.has(name))mustHave.delete(name);else mustHave.add(name);renderRoster();}
-function collabUnitCount(names,index=comboIndex){const members=DATA.combos[index]||[];return names.includes("Sona")?1+names.filter(n=>members.includes(n)).length:0;}
-function traitsFor(names){let c={};names.forEach(n=>(byName[n]?.traits||[]).forEach(t=>c[t]=(c[t]||0)+1));Object.entries(emblemCounts).forEach(([t,n])=>c[t]=(c[t]||0)+n);if(names.includes("Sona"))c["Collab"]=collabUnitCount(names);return c;}
+function collabUnitCount(names){return names.includes("Sona")?1+names.filter(n=>collabAssigned.has(n)).length:0;}
+function traitsFor(names){
+  const c={};
+  names.forEach(n=>{
+    (byName[n]?.traits||[]).forEach(t=>c[t]=(c[t]||0)+1);
+    if(collabAssigned.has(n))c.Collab=(c.Collab||0)+1;
+  });
+  Object.entries(emblemCounts).forEach(([t,n])=>c[t]=(c[t]||0)+n);
+  if(names.includes("Sona"))c.Collab=(c.Collab||0)+1;
+  return c;
+}
 function emblemSynergyBonus(names){const base={};names.forEach(n=>(byName[n]?.traits||[]).forEach(t=>base[t]=(base[t]||0)+1));const before=activeTraits(base);const after=activeTraits(traitsFor(names));let bonus=0;for(const t of after){if(!emblemCounts[t.name])continue;const old=before.find(x=>x.name===t.name);if(!old&&t.bp>0)bonus+=11;else if(old&&t.bp>old.bp)bonus+=(t.bp-old.bp)*5;}return bonus;}
 function activeTraits(counts){return Object.entries(counts).map(([t,n])=>{let th=DATA.thresholds[t]||[];let bp=th.filter(x=>n>=x).pop()||0;return {name:t,n,bp,unique:DATA.uniqueTraits.includes(t)};}).filter(t=>t.bp>0||t.unique).sort((a,b)=>(b.bp>0)-(a.bp>0)||b.bp-a.bp||b.n-a.n||a.name.localeCompare(b.name));}
 function lineupBalance(names){let front=0,back=0;names.forEach(n=>{const ts=byName[n]?.traits||[];if(ts.some(t=>TANK_TRAITS.includes(t)))front++;if(ts.some(t=>DAMAGE_TRAITS.includes(t)))back++;});const total=front+back;const ratio=total?front/total:0;let score=0;if(total){if(ratio>=.58&&ratio<=.72)score=7;else score=-Math.abs(ratio-.65)*32;}return {front,back,ratio,score};}
-function scoreBoard(names){let c=traitsFor(names), act=activeTraits(c), diverse=act.filter(t=>t.bp>0&&!t.unique&&t.name!=="Collab").length;let low=names.filter(n=>byName[n]?.cost<=2).length;let cost=names.reduce((s,n)=>s+(byName[n]?.cost||0),0);let tierAvg=names.reduce((s,n)=>s+tierValue(tiers[n]||"B"),0)/Math.max(1,names.length);let metaBonus=names.reduce((sum,n)=>{let tier=tierValue(tiers[n]||"B")-3;let avg=META_TFT_UNITS[n]?.avgPlace;let placeBonus=Number.isFinite(avg)?Math.max(-1.2,Math.min(1.2,(4.5-avg)*.55)):0;return sum+tier*1.5+placeBonus;},0);let lowBonus=low>=2&&low<=3?9:low<2?-(2-low)*7:-(low-3)*7;let balance=lineupBalance(names);let collab=collabUnitCount(names);let collabBonus=collab===3?24:collab>3?Math.max(0,24-(collab-3)*12):-(3-collab)*30;let emblemBonus=emblemSynergyBonus(names);let score=diverse*12+act.filter(t=>t.bp>=3).length*2+lowBonus-cost*.42+metaBonus+balance.score+collabBonus+emblemBonus;return {c,act,diverse,low,cost,tierAvg,metaBonus,balance,collab,collabBonus,emblemBonus,score};}
+function scoreBoard(names){let c=traitsFor(names), act=activeTraits(c), diverse=act.filter(t=>t.bp>0&&!t.unique&&t.name!=="Collab").length;let low=names.filter(n=>byName[n]?.cost<=2).length;let cost=names.reduce((s,n)=>s+(byName[n]?.cost||0),0);let tierAvg=names.reduce((s,n)=>s+tierValue(tiers[n]||"B"),0)/Math.max(1,names.length);let metaBonus=names.reduce((sum,n)=>{let tier=tierValue(tiers[n]||"B")-3;let avg=META_TFT_UNITS[n]?.avgPlace;let placeBonus=Number.isFinite(avg)?Math.max(-1.2,Math.min(1.2,(4.5-avg)*.55)):0;return sum+tier*1.5+placeBonus;},0);let lowBonus=low>=2&&low<=3?9:low<2?-(2-low)*7:-(low-3)*7;let balance=lineupBalance(names);let collab=collabUnitCount(names);let collabBonus=collab===3?24:collab>3?Math.max(0,24-(collab-3)*12):-(3-collab)*30;let emblemBonus=emblemSynergyBonus(names);let hyperpopPenalty=names.filter(n=>(byName[n]?.traits||[]).includes("Hyperpop")&&!collabPicks.has(n)&&!mustHave.has(n)).length*18;let score=diverse*12+act.filter(t=>t.bp>=3).length*2+lowBonus-cost*.42+metaBonus+balance.score+collabBonus+emblemBonus-hyperpopPenalty;return {c,act,diverse,low,cost,tierAvg,metaBonus,balance,collab,collabBonus,emblemBonus,hyperpopPenalty,score};}
 const ITEM_KO={
 "adaptivehelm":"적응형 투구","archangelsstaff":"대천사의 지팡이","bansheesveil":"밴시의 장막","bluebuff":"푸른 파수꾼","bloodthirster":"피바라기","bramblevest":"덤불 조끼","crownguard":"크라운가드","deathblade":"죽음의 검","dragonsclaw":"용의 발톱","edgeofnight":"밤의 끝자락","evenshroud":"이븐슈라우드","gargoylestoneplate":"가고일 돌갑옷","giantslayer":"거인 학살자","goldcollector":"골드 수집가","guinsoosrageblade":"구인수의 격노검","handofjustice":"정의의 손길","infinityedge":"무한의 대검","ionicspark":"이온 충격기","jeweledgauntlet":"보석 건틀릿","lastwhisper":"최후의 속삭임","morellonomicon":"모렐로노미콘","nashorstooth":"내셔의 이빨","protectorsvow":"수호자의 맹세","rabadonsdeathcap":"라바돈의 죽음모자","redbuff":"레드 버프","redemption":"구원","spearofshojin":"쇼진의 창","spiritvisage":"정령의 형상","statikkshiv":"스태틱의 단검","steadfastheart":"굳건한 심장","steraksgage":"스테락의 도전","sunfirecape":"태양불꽃 망토","thiefsgloves":"도적의 장갑","titansresolve":"거인의 결의","voidstaff":"공허의 지팡이","warmogsarmor":"워모그의 갑옷","witsend":"마법사의 최후","snipersfocus":"저격수의 집중","sunderedsky":"갈라진 하늘","bluebuff":"푸른 파수꾼"
 };
@@ -92,57 +115,69 @@ function roleCandidateScore(name,role,label=""){const u=byName[name]||{},s=META_
 function getRoleChampions(names){const candidates=names.filter(n=>n!=="Sona");if(!candidates.length)return [];const roles=[{id:"mainCarry",label:"메인 딜러",kind:"딜러"},{id:"mainTank",label:"메인 탱커",kind:"탱커"},{id:"subTank",label:"서브 탱커",kind:"탱커"},{id:"subCarry",label:"서브 딜러",kind:"딜러"}];const used=new Set();return roles.map(role=>{const available=candidates.filter(n=>!used.has(n));if(!available.length)return {...role,champ:null};const champ=available.slice().sort((a,b)=>roleCandidateScore(b,role.kind,role.label)-roleCandidateScore(a,role.kind,role.label))[0];used.add(champ);return {...role,champ};}).filter(x=>x.champ);}
 function getRoleItems(champ,kind){const popular=(META_TFT_UNITS[champ]?.popularItems||[]).filter(x=>x&&x.name).map(x=>({...x,_source:"기물별 인기 아이템"}));const deckData=META_TFT_DATA.metaDeckItems?.[champ];const deckItems=(Array.isArray(deckData)?deckData:(deckData?.items||[])).filter(x=>x&&x.name).map(x=>({...x,_source:"메타 덱 사용 통계"}));const merged=new Map();[...popular,...deckItems].forEach(x=>{const key=normItem(x.name);const old=merged.get(key);if(!old||x._source==="메타 덱 사용 통계")merged.set(key,{...old,...x});});const list=[...merged.values()];const keys=kind==="딜러"?DAMAGE_ITEMS:TANK_ITEMS;return list.map(item=>{const norm=normItem(item.name);const matched=keys.some(k=>norm.includes(k)||k.includes(norm));const avg=Number(item.avgPlace??item.avg_place);const top4=Number(item.top4RatePercent??item.top4Rate??item.top4_rate);const win=Number(item.winRatePercent??item.winRate??item.win_rate);const sample=Number(item.count??item.games??item.sampleSize);const performance=Number.isFinite(avg)?Math.max(-3,Math.min(3,(4.5-avg)*1.5)):0;const top4Bonus=Number.isFinite(top4)?(top4>1?top4/10:top4*10):0;const winBonus=Number.isFinite(win)?(win>1?win/10:win*10):0;return {...item,_score:(matched?4:0)+(item._source==="메타 덱 사용 통계"?2.5:0)+performance+top4Bonus+winBonus+Math.log10(Math.max(1,sample||1))*.15};}).sort((a,b)=>b._score-a._score).slice(0,3);}
 function renderRoleItems(names){const box=$("roleItems");if(!box)return;const roles=getRoleChampions(names);const itemUnitCount=Number(META_TFT_DATA.popularItemUnitCount||0);$("roleItemSource").textContent=itemUnitCount?`아이템 데이터 ${itemUnitCount}기물`:`MetaTFT 데이터 대기`;if(!roles.length){box.innerHTML='<div class="role-empty">추천 역할을 배정할 기물이 없습니다.</div>';return;}box.innerHTML=roles.map(role=>{const champ=role.champ,unit=byName[champ],items=getRoleItems(champ,role.kind);return `<div class="role-card"><div class="role-card-head"><span class="role-label">${role.label}</span><span class="tier ${tiers[champ]||"B"}">${tiers[champ]||"B"}</span></div><div class="role-unit">${displayName(champ)}<small>${unit?.cost||"?"}코스트 · ${unit?.cost>=4?"주요 역할 후보":"보조 역할 후보"}</small></div><div class="role-item-list">${items.map(item=>{const ko=itemDisplayName(item.name);const img=item.imageUrl?`<img src="${item.imageUrl}" alt="${ko}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`:"";const avg=Number(item.avgPlace??item.avg_place);const stat=Number.isFinite(avg)?`평균 ${avg.toFixed(2)}`:(item._source||"인기 아이템");return `<div class="role-item">${img}<span class="item-fallback" style="${item.imageUrl?'display:none':''}">${ko.slice(0,1)}</span><span>${ko}</span><span style="color:#8f98ad">${stat}</span></div>`;}).join("")||'<div class="role-empty">추천 아이템 데이터 없음</div>'}</div></div>`;}).join("")+`<div class="role-note">메인 역할은 4~5코스트를 우선하고, 서브 역할은 3코스트 이상도 활용합니다. 기물별 인기 아이템과 수집된 메타 덱 아이템을 함께 비교합니다. 메타 덱 통계가 아직 수집되지 않은 경우에는 기존 인기 아이템 데이터만 사용합니다.</div>`;}
-function renderBoard(){let names=selected.slice(0,+$("boardSize").value);$("board").innerHTML=names.map(n=>{let u=byName[n];return `<div class="slot"><strong>${displayName(n)}</strong><small>${u?.cost||'?'}코 · MetaTFT ${tiers[n]||"B"}티어</small><small>${(u?.traits||[]).join(" / ")}</small>${n==="Sona"?"<small>필수 · 해금</small>":`<button data-remove="${n}" ${mustHave.has(n)?"disabled":""}>${mustHave.has(n)?"필수":"제거"}</button>`}</div>`}).join("")||'<div class="empty">비어 있는 덱입니다.</div>'; $("board").querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>toggle(b.dataset.remove));const x=scoreBoard(names);$("deckCost").textContent="총 코스트 "+x.cost;$("traitCount").textContent=x.diverse;$("lowCount").textContent=x.low;$("avgTier").textContent=x.tierAvg.toFixed(1);$("score").textContent=x.score.toFixed(1)+"점";$("traits").innerHTML=x.act.map(t=>`<div class="trait ${t.bp?'active':''}"><span>${t.name}${t.unique?' · 고유':''}</span><em>${t.bp?t.bp+'단계':t.n+'명'}</em></div>`).join("")||'<div class="empty">활성화된 시너지가 없습니다.</div>';let collab=x.collab;let msg=`<p>일반 시너지 ${x.diverse}종 활성화 · 저코스트 ${x.low}명 · 총 코스트 ${x.cost}</p><p>콜라보: 소나 포함 ${collab}명 · ${collab>=3?'3 콜라보 달성':`3 콜라보까지 ${3-collab}명 부족`}</p><p>전방 성향 ${x.balance.front}명 / 후방 성향 ${x.balance.back}명 · 비율 ${(x.balance.ratio*100).toFixed(0)}%</p>`;let locked=names.filter(n=>isUnlock(byName[n]));if(locked.length)msg+=`<p>해금 필요: ${locked.map(n=>displayName(n)+" — "+displayUnlock(byName[n].unlock)).join(" / ")}</p>`;if(!names.includes("Sona"))msg+="<p>소나가 빠져 있습니다. 필수 기물입니다.</p>";if(Object.keys(emblemCounts).length){const boosted=Object.entries(emblemCounts).map(([t,n])=>{const baseCount=names.reduce((v,name)=>v+((byName[name]?.traits||[]).includes(t)?1:0),0);const total=baseCount+n;const bp=(DATA.thresholds[t]||[]).filter(v=>total>=v).pop()||0;return `${t} ×${n} (기물 ${baseCount}+상징 ${n}${bp?` · ${bp}단계 활성`:""})`;});msg+=`<p>상징 반영: ${boosted.join(" / ")}</p>`;if(x.emblemBonus)msg+=`<p>상징으로 추가 확보한 시너지 점수 +${x.emblemBonus}</p>`;}msg+="<p>추천 점수는 콜라보 3 활성화 우선·상징으로 활성화되는 시너지·메타 티어·평균 등수·저코스트 2~3명 구성·전방/후방 역할 균형·총 코스트를 반영합니다.</p>";$("analysis").innerHTML=msg;renderRoleItems(names);}
+function renderBoard(){let names=selected.slice(0,+$("boardSize").value);$("board").innerHTML=names.map(n=>{let u=byName[n];return `<div class="slot"><strong>${displayName(n)}</strong><small>${u?.cost||'?'}코 · MetaTFT ${tiers[n]||"B"}티어</small><small>${displayUnitTraits(n).replaceAll(" · "," / ")}</small>${n==="Sona"?"<small>필수 · 해금</small>":`<button data-remove="${n}" ${mustHave.has(n)?"disabled":""}>${mustHave.has(n)?"필수":"제거"}</button>`}</div>`}).join("")||'<div class="empty">비어 있는 덱입니다.</div>'; $("board").querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>toggle(b.dataset.remove));const x=scoreBoard(names);$("deckCost").textContent="총 코스트 "+x.cost;$("traitCount").textContent=x.diverse;$("lowCount").textContent=x.low;$("avgTier").textContent=x.tierAvg.toFixed(1);$("score").textContent=x.score.toFixed(1)+"점";$("traits").innerHTML=x.act.map(t=>`<div class="trait ${t.bp?'active':''}"><span>${traitDisplayName(t.name)}${t.unique?' · 고유':''}</span><em>${t.bp?t.bp+'단계':t.n+'명'}</em></div>`).join("")||'<div class="empty">활성화된 시너지가 없습니다.</div>';let collab=x.collab;let msg=`<p>일반 시너지 ${x.diverse}종 활성화 · 저코스트 ${x.low}명 · 총 코스트 ${x.cost}</p><p>콜라보: 소나 포함 ${collab}명 · ${collab>=3?'3 콜라보 달성':`3 콜라보까지 ${3-collab}명 부족`}</p><p>전방 성향 ${x.balance.front}명 / 후방 성향 ${x.balance.back}명 · 비율 ${(x.balance.ratio*100).toFixed(0)}%</p>`;let locked=names.filter(n=>isUnlock(byName[n]));if(locked.length)msg+=`<p>해금 필요: ${locked.map(n=>displayName(n)+" — "+displayUnlock(byName[n].unlock)).join(" / ")}</p>`;if(!names.includes("Sona"))msg+="<p>소나가 빠져 있습니다. 필수 기물입니다.</p>";if(Object.keys(emblemCounts).length){const boosted=Object.entries(emblemCounts).map(([t,n])=>{const baseCount=names.reduce((v,name)=>v+((byName[name]?.traits||[]).includes(t)?1:0),0);const total=baseCount+n;const bp=(DATA.thresholds[t]||[]).filter(v=>total>=v).pop()||0;return `${traitDisplayName(t)} ×${n} (기물 ${baseCount}+상징 ${n}${bp?` · ${bp}단계 활성`:""})`;});msg+=`<p>상징 반영: ${boosted.join(" / ")}</p>`;if(x.emblemBonus)msg+=`<p>상징으로 추가 확보한 시너지 점수 +${x.emblemBonus}</p>`;}msg+="<p>추천 점수는 콜라보 3 활성화 우선·상징으로 활성화되는 시너지·메타 티어·평균 등수·저코스트 2~3명 구성·전방/후방 역할 균형·총 코스트를 반영하며, 하이퍼팝 기물은 지정하지 않은 경우 우선 회피합니다.</p>";$("analysis").innerHTML=msg;renderRoleItems(names);}
 function renderTiers(){let list=selected.filter(n=>n!=="Sona");let names=list.length?list:["Sona"];$("tierEditor").innerHTML=names.map(n=>{let stats=META_TFT_UNITS[n];let detail=stats?`MetaTFT · 평균 등수 ${stats.avgPlace??"—"} · 승률 ${stats.winRatePercent!=null?stats.winRatePercent+"%":"—"} · 픽률 ${stats.pickRatePercent!=null?stats.pickRatePercent+"%":"—"}`:"수집된 MetaTFT 통계 없음 · 중립 티어 B 적용";return `<label class="field" style="justify-content:space-between;margin:8px 0;color:var(--text);gap:10px"><span>${displayName(n)}<small style="display:block;color:var(--muted);font-size:10px;margin-top:3px">${detail}</small></span><select data-tier="${n}" style="background:#10131d;color:white;border:1px solid var(--line);border-radius:8px;padding:6px"><option ${tiers[n]==="S"?'selected':''}>S</option><option ${tiers[n]==="A"?'selected':''}>A</option><option ${tiers[n]==="B"?'selected':''}>B</option><option ${tiers[n]==="C"?'selected':''}>C</option><option ${tiers[n]==="D"?'selected':''}>D</option></select></label>`}).join("");$("tierEditor").querySelectorAll("select").forEach(s=>s.onchange=()=>{tiers[s.dataset.tier]=s.value;renderRoster();renderCombos();renderBoard();});}
 function renderMetaStatus(){let box=$("metaSyncStatus");let units=META_TFT_UNITS||{};let count=Object.keys(units).length;let metaDeckItems=META_TFT_DATA.metaDeckItems||{};let deckItemCount=Object.values(metaDeckItems).reduce((n,v)=>n+(Array.isArray(v)?v.length:(v?.items||[]).length),0);if(!META_TFT_DATA.updatedAt||count===0){box.innerHTML=`아직 챔피언 티어 자동 수집 데이터가 없습니다. GitHub 저장소에 올린 뒤 <b>Actions → Update MetaTFT tiers → Run workflow</b>를 실행해야 합니다. 현재는 중립 티어 B를 사용합니다.<br>메타 덱 아이템 통계: ${deckItemCount?deckItemCount+"개 항목 수집":"아직 수집되지 않음"}`;return;}let date=new Date(META_TFT_DATA.updatedAt);let stamp=Number.isNaN(date.getTime())?META_TFT_DATA.updatedAt:date.toLocaleString("ko-KR",{timeZone:"Asia/Seoul"});let counts={};Object.values(units).forEach(x=>counts[x.tier]=(counts[x.tier]||0)+1);box.innerHTML=`<b>자동 수집 완료</b> · ${count}개 기물 · ${META_TFT_DATA.patch||"최신 패치"}<br>수집 시각: ${stamp} (한국 시간)<br>기준: 랭크 게임 · 최근 ${META_TFT_DATA.windowDays||3}일 · 티어 ${Object.entries(counts).map(([k,v])=>k+" "+v+"개").join(" / ")}<br>메타 덱 아이템 통계: ${deckItemCount?deckItemCount+"개 항목 수집":"아직 수집되지 않음 · 기물별 인기 아이템 사용"}<br><span style="color:var(--muted)">GitHub Actions가 12시간마다 파일을 갱신합니다. 새 데이터 반영에는 홈페이지 새로고침이 필요합니다.</span>`;}
 function generate(){
- const size=+$("boardSize").value, compatible=compatibleCombos();
- if(!compatible.length){alert("선택한 콜라보 기물들이 함께 속한 조합을 찾지 못했습니다. 선택을 줄이거나 같은 조합의 기물을 골라주세요.");return;}
+ const size=+$("boardSize").value;
+ const picked=[...collabPicks];
+ const invalid=picked.filter(n=>!collabUnits.includes(n));
+ if(invalid.length){alert("콜라보 지정 기물을 확인해주세요.");return;}
+ const requiredBase=[...new Set(["Sona",...picked,...mustHave])];
+ if(requiredBase.length>size){alert("필수 기물과 지정한 콜라보 기물 수가 덱 인원을 초과합니다.");return;}
+ const need=Math.max(0,2-picked.length);
+ const candidates=collabUnits.filter(n=>!picked.includes(n)&&!requiredBase.includes(n))
+   .sort((a,b)=>{
+     const score=n=>{
+       const stats=META_TFT_UNITS[n]||{};
+       const tier=tierValue(tiers[n]||"B");
+       const place=Number(stats.avgPlace);
+       const hyper=(byName[n]?.traits||[]).includes("Hyperpop")?18:0;
+       return tier*3+(Number.isFinite(place)?(4.5-place)*2:0)-hyper;
+     };
+     return score(b)-score(a);
+   }).slice(0,16);
+ const assignments=[];
+ function choose(start,left,chosen){
+   if(left===0){assignments.push([...chosen]);return;}
+   for(let i=start;i<=candidates.length-left;i++)choose(i+1,left-1,[...chosen,candidates[i]]);
+ }
+ if(need===0)assignments.push([]);else choose(0,need,[]);
+ if(!assignments.length){alert("콜라보 3 활성화에 필요한 추가 콜라보 기물을 찾지 못했습니다.");return;}
  let best=null;
- for(const item of compatible){
-  comboIndex=item.index;
-  const members=item.members;
-  const preferred=[...collabPicks].filter(n=>members.includes(n));
-  const pairs=[];
-  for(let i=0;i<members.length;i++)for(let j=i+1;j<members.length;j++){
-   const pair=[members[i],members[j]];
-   pairs.push({pair,preference:pair.filter(n=>preferred.includes(n)).length});
-  }
-  pairs.sort((a,b)=>b.preference-a.preference);
-  for(const option of pairs){
-   const base=[...new Set(["Sona",...option.pair,...mustHave])];
-   if(base.length>size)continue;
-   if(collabUnitCount(base,item.index)<3)continue;
+ for(const auto of assignments){
+   collabAssigned=new Set([...picked,...auto]);
+   const base=[...new Set([...requiredBase,...auto])];
+   if(base.length>size||collabUnitCount(base)<3)continue;
    const pool=DATA.units.filter(u=>u.name!=="Sona"&&!base.includes(u.name));
    let beam=[base];
    for(let k=base.length;k<size;k++){
-    const next=[];
-    for(const b of beam)for(const u of pool){
-     if(b.includes(u.name))continue;
-     const nb=[...b,u.name],ss=scoreBoard(nb);
-     next.push({names:nb,score:ss.score});
-    }
-    next.sort((a,b)=>b.score-a.score);
-    const seen=new Set();beam=[];
-    for(const candidate of next){
-     const sig=candidate.names.slice().sort().join("|");
-     if(!seen.has(sig)){seen.add(sig);beam.push(candidate.names);if(beam.length>=36)break;}
-    }
-    if(!beam.length)break;
+     const next=[];
+     for(const b of beam)for(const u of pool){
+       if(b.includes(u.name))continue;
+       const nb=[...b,u.name],ss=scoreBoard(nb);
+       next.push({names:nb,score:ss.score});
+     }
+     next.sort((a,b)=>b.score-a.score);
+     const seen=new Set();beam=[];
+     for(const candidate of next){
+       const sig=candidate.names.slice().sort().join("|");
+       if(!seen.has(sig)){seen.add(sig);beam.push(candidate.names);if(beam.length>=36)break;}
+     }
+     if(!beam.length)break;
    }
    for(const names of beam){
-    const ss=scoreBoard(names);
-    if(ss.collab<3)continue;
-    const total=ss.score+option.preference*9;
-    if(!best||total>best.score)best={names,score:total,comboIndex:item.index};
+     const ss=scoreBoard(names);
+     if(ss.collab<3)continue;
+     const total=ss.score;
+     if(!best||total>best.score)best={names,score:total,assigned:[...collabAssigned]};
    }
-  }
  }
  if(best){
-  selected=best.names;comboIndex=best.comboIndex;
-  renderCombos();renderRoster();renderBoard();renderTiers();
- }else alert("조건에 맞는 덱을 찾지 못했습니다. 덱 인원이나 필수 기물 수, 콜라보 선택을 확인해주세요.");
+   selected=best.names;collabAssigned=new Set(best.assigned);
+   renderCombos();renderRoster();renderBoard();renderTiers();
+ }else{collabAssigned=new Set(picked);alert("조건에 맞는 덱을 찾지 못했습니다. 덱 인원이나 필수 기물 수를 확인해주세요.");}
 }
-$("generate").onclick=generate;$("collabSearch").oninput=e=>{collabQuery=e.target.value;renderCombos();};$("reset").onclick=()=>{selected=["Sona"];mustHave.clear();collabPicks.clear();collabQuery="";$("collabSearch").value="";emblemCounts={};renderEmblems();renderCombos();renderRoster();renderBoard();renderTiers();};$("search").oninput=e=>{query=e.target.value;renderRoster();};$("costFilters").querySelectorAll("button").forEach(b=>b.onclick=()=>{filter=b.dataset.cost;$("costFilters").querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));renderRoster();});$("boardSize").onchange=()=>{if(selected.length>+$("boardSize").value)selected=selected.slice(0,+$("boardSize").value);renderRoster();renderBoard();};$("copy").onclick=async()=>{let text="TFT Set 19 추천 덱\\n"+selected.map(n=>displayName(n)+" ("+byName[n].cost+"코)").join("\\n");try{await navigator.clipboard.writeText(text);alert("덱 구성을 복사했습니다.");}catch(e){alert(text);}};$("meta").onclick=()=>window.open("https://www.metatft.com/units?set=TFTSet19","_blank");$("resetTiers").onclick=()=>{tiers={...DEFAULT_TIERS};renderTiers();renderRoster();renderCombos();renderBoard();};
+$("generate").onclick=generate;$("collabSearch").oninput=e=>{collabQuery=e.target.value;renderCombos();};$("reset").onclick=()=>{selected=["Sona"];mustHave.clear();collabPicks.clear();collabAssigned.clear();collabQuery="";$("collabSearch").value="";emblemCounts={};renderEmblems();renderCombos();renderRoster();renderBoard();renderTiers();};$("search").oninput=e=>{query=e.target.value;renderRoster();};$("costFilters").querySelectorAll("button").forEach(b=>b.onclick=()=>{filter=b.dataset.cost;$("costFilters").querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));renderRoster();});$("boardSize").onchange=()=>{if(selected.length>+$("boardSize").value)selected=selected.slice(0,+$("boardSize").value);renderRoster();renderBoard();};$("copy").onclick=async()=>{let text="TFT Set 19 추천 덱\\n"+selected.map(n=>displayName(n)+" ("+byName[n].cost+"코)").join("\\n");try{await navigator.clipboard.writeText(text);alert("덱 구성을 복사했습니다.");}catch(e){alert(text);}};$("meta").onclick=()=>window.open("https://www.metatft.com/units?set=TFTSet19","_blank");$("resetTiers").onclick=()=>{tiers={...DEFAULT_TIERS};renderTiers();renderRoster();renderCombos();renderBoard();};
 renderEmblems();renderCombos();renderRoster();renderBoard();renderTiers();renderMetaStatus();
 </script></body></html>
