@@ -6,16 +6,190 @@ window.META_TFT_DATA = {
   "patch": "MetaTFT 기본 최신 패치",
   "queue": "Ranked",
   "windowDays": 3,
-  "updatedAt": "2026-12-23T15:38:08+00:00",
-  "unitCount": 41,
-  "popularItemUnitCount": 41,
+  "updatedAt": "2026-12-24T03:40:15+00:00",
+  "unitCount": 47,
+  "popularItemUnitCount": 47,
   "units": {
+    "Sona": {
+      "tier": "S",
+      "avgPlace": 2.75,
+      "winRatePercent": 43.7,
+      "pickRatePercent": 2.3,
+      "games": 187394,
+      "popularItems": [
+        {
+          "name": "Adaptive Helm",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_adaptivehelm.png"
+        },
+        {
+          "name": "Blue Buff",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_bluebuff.png"
+        },
+        {
+          "name": "Jeweled Gauntlet",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
+        },
+        {
+          "name": "Void Staff",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_voidstaff.png"
+        },
+        {
+          "name": "Spear of Shojin",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
+        }
+      ]
+    },
+    "Baron Nashor": {
+      "tier": "S",
+      "avgPlace": 2.83,
+      "winRatePercent": 30.7,
+      "pickRatePercent": 1.0,
+      "games": 79594,
+      "popularItems": [
+        {
+          "name": "Infinity Edge",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_infinityedge.png"
+        },
+        {
+          "name": "Giant Slayer",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_giantslayer.png"
+        },
+        {
+          "name": "Bloodthirster",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png"
+        },
+        {
+          "name": "Sterak's Gage",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_steraksgage.png"
+        },
+        {
+          "name": "Hand Of Justice",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_handofjustice.png"
+        }
+      ]
+    },
+    "Smeech": {
+      "tier": "S",
+      "avgPlace": 2.97,
+      "winRatePercent": 26.1,
+      "pickRatePercent": 10.1,
+      "games": 842349,
+      "popularItems": [
+        {
+          "name": "Bloodthirster",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png"
+        },
+        {
+          "name": "Sterak's Gage",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_steraksgage.png"
+        },
+        {
+          "name": "Edge of Night",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png"
+        },
+        {
+          "name": "Hand Of Justice",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_handofjustice.png"
+        },
+        {
+          "name": "Thief's Gloves",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
+        }
+      ]
+    },
+    "Lee Sin": {
+      "tier": "S",
+      "avgPlace": 3.62,
+      "winRatePercent": 23.4,
+      "pickRatePercent": 3.1,
+      "games": 254580,
+      "popularItems": [
+        {
+          "name": "Scroll of Heavenly Prayer",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_heavenscale19_heavenlyprayer.png"
+        },
+        {
+          "name": "Bloodthirster",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png"
+        },
+        {
+          "name": "Scroll of The Beast",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_heavenscale19_dangerousitem.png"
+        },
+        {
+          "name": "Sterak's Gage",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_steraksgage.png"
+        },
+        {
+          "name": "Edge of Night",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png"
+        }
+      ]
+    },
+    "Nidalee": {
+      "tier": "S",
+      "avgPlace": 3.72,
+      "winRatePercent": 20.9,
+      "pickRatePercent": 7.1,
+      "games": 593490,
+      "popularItems": [
+        {
+          "name": "Jeweled Gauntlet",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
+        },
+        {
+          "name": "Thief's Gloves",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
+        },
+        {
+          "name": "Spear of Shojin",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
+        },
+        {
+          "name": "Hand Of Justice",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_handofjustice.png"
+        },
+        {
+          "name": "Void Staff",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_voidstaff.png"
+        }
+      ]
+    },
+    "Twisted Fate": {
+      "tier": "S",
+      "avgPlace": 3.73,
+      "winRatePercent": 19.9,
+      "pickRatePercent": 12.0,
+      "games": 996670,
+      "popularItems": [
+        {
+          "name": "Guinsoo's Rageblade",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
+        },
+        {
+          "name": "Jeweled Gauntlet",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
+        },
+        {
+          "name": "Void Staff",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_voidstaff.png"
+        },
+        {
+          "name": "Giant Slayer",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_giantslayer.png"
+        },
+        {
+          "name": "Hextech Gunblade",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_hextechgunblade.png"
+        }
+      ]
+    },
     "Vi": {
       "tier": "S",
       "avgPlace": 3.75,
-      "winRatePercent": 21.9,
+      "winRatePercent": 22.0,
       "pickRatePercent": 8.3,
-      "games": 596504,
+      "games": 690930,
       "popularItems": [
         {
           "name": "Thief's Gloves",
@@ -44,7 +218,7 @@ window.META_TFT_DATA = {
       "avgPlace": 3.87,
       "winRatePercent": 19.7,
       "pickRatePercent": 10.8,
-      "games": 772094,
+      "games": 897421,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -73,7 +247,7 @@ window.META_TFT_DATA = {
       "avgPlace": 3.92,
       "winRatePercent": 18.6,
       "pickRatePercent": 2.4,
-      "games": 171976,
+      "games": 200527,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -102,7 +276,7 @@ window.META_TFT_DATA = {
       "avgPlace": 3.94,
       "winRatePercent": 19.2,
       "pickRatePercent": 8.6,
-      "games": 618454,
+      "games": 712480,
       "popularItems": [
         {
           "name": "Thief's Gloves",
@@ -128,10 +302,10 @@ window.META_TFT_DATA = {
     },
     "Taliyah": {
       "tier": "S",
-      "avgPlace": 3.99,
+      "avgPlace": 4.0,
       "winRatePercent": 13.1,
       "pickRatePercent": 1.9,
-      "games": 135655,
+      "games": 159056,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -158,9 +332,9 @@ window.META_TFT_DATA = {
     "Miss Fortune": {
       "tier": "S",
       "avgPlace": 4.03,
-      "winRatePercent": 19.7,
+      "winRatePercent": 19.6,
       "pickRatePercent": 8.1,
-      "games": 579163,
+      "games": 673566,
       "popularItems": [
         {
           "name": "Last Whisper",
@@ -179,8 +353,8 @@ window.META_TFT_DATA = {
           "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_redbuff.png"
         },
         {
-          "name": "Deathblade",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_deathblade.png"
+          "name": "Guinsoo's Rageblade",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
         }
       ]
     },
@@ -189,7 +363,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.13,
       "winRatePercent": 13.3,
       "pickRatePercent": 9.4,
-      "games": 673226,
+      "games": 783147,
       "popularItems": [
         {
           "name": "Edge of Night",
@@ -213,41 +387,12 @@ window.META_TFT_DATA = {
         }
       ]
     },
-    "Dr. Mundo": {
-      "tier": "S",
-      "avgPlace": 4.14,
-      "winRatePercent": 18.0,
-      "pickRatePercent": 16.1,
-      "games": 1150128,
-      "popularItems": [
-        {
-          "name": "Gargoyle Stoneplate",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
-        },
-        {
-          "name": "Warmog's Armor",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
-        },
-        {
-          "name": "Spirit Visage",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
-        },
-        {
-          "name": "Crownguard",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
-        },
-        {
-          "name": "Thief's Gloves",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
-        }
-      ]
-    },
     "Zeri": {
       "tier": "S",
       "avgPlace": 4.14,
       "winRatePercent": 17.7,
       "pickRatePercent": 5.4,
-      "games": 388708,
+      "games": 448660,
       "popularItems": [
         {
           "name": "Spear of Shojin",
@@ -271,12 +416,41 @@ window.META_TFT_DATA = {
         }
       ]
     },
-    "Vladimir": {
+    "Dr. Mundo": {
       "tier": "S",
       "avgPlace": 4.14,
+      "winRatePercent": 18.0,
+      "pickRatePercent": 16.0,
+      "games": 1330073,
+      "popularItems": [
+        {
+          "name": "Gargoyle Stoneplate",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+        },
+        {
+          "name": "Warmog's Armor",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
+        },
+        {
+          "name": "Spirit Visage",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
+        },
+        {
+          "name": "Crownguard",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
+        },
+        {
+          "name": "Thief's Gloves",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
+        }
+      ]
+    },
+    "Vladimir": {
+      "tier": "S",
+      "avgPlace": 4.15,
       "winRatePercent": 16.0,
       "pickRatePercent": 8.5,
-      "games": 610309,
+      "games": 709962,
       "popularItems": [
         {
           "name": "Morellonomicon",
@@ -305,7 +479,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.15,
       "winRatePercent": 12.5,
       "pickRatePercent": 10.7,
-      "games": 766037,
+      "games": 892208,
       "popularItems": [
         {
           "name": "Hand Of Justice",
@@ -331,10 +505,10 @@ window.META_TFT_DATA = {
     },
     "Janna": {
       "tier": "S",
-      "avgPlace": 4.18,
+      "avgPlace": 4.19,
       "winRatePercent": 19.4,
       "pickRatePercent": 3.7,
-      "games": 263539,
+      "games": 306359,
       "popularItems": [
         {
           "name": "Morellonomicon",
@@ -359,11 +533,11 @@ window.META_TFT_DATA = {
       ]
     },
     "Gwen": {
-      "tier": "S",
+      "tier": "A",
       "avgPlace": 4.2,
       "winRatePercent": 13.2,
-      "pickRatePercent": 4.8,
-      "games": 345612,
+      "pickRatePercent": 4.9,
+      "games": 403851,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -391,8 +565,8 @@ window.META_TFT_DATA = {
       "tier": "A",
       "avgPlace": 4.21,
       "winRatePercent": 13.2,
-      "pickRatePercent": 5.2,
-      "games": 369193,
+      "pickRatePercent": 5.1,
+      "games": 428010,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -421,7 +595,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.21,
       "winRatePercent": 10.5,
       "pickRatePercent": 10.5,
-      "games": 753356,
+      "games": 877172,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -449,8 +623,8 @@ window.META_TFT_DATA = {
       "tier": "A",
       "avgPlace": 4.23,
       "winRatePercent": 13.4,
-      "pickRatePercent": 12.8,
-      "games": 917565,
+      "pickRatePercent": 12.9,
+      "games": 1073670,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -478,8 +652,8 @@ window.META_TFT_DATA = {
       "tier": "A",
       "avgPlace": 4.24,
       "winRatePercent": 13.0,
-      "pickRatePercent": 10.0,
-      "games": 716617,
+      "pickRatePercent": 10.1,
+      "games": 838254,
       "popularItems": [
         {
           "name": "Spear of Shojin",
@@ -507,8 +681,8 @@ window.META_TFT_DATA = {
       "tier": "A",
       "avgPlace": 4.25,
       "winRatePercent": 14.8,
-      "pickRatePercent": 11.4,
-      "games": 817738,
+      "pickRatePercent": 11.5,
+      "games": 959848,
       "popularItems": [
         {
           "name": "Void Staff",
@@ -537,7 +711,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.26,
       "winRatePercent": 14.7,
       "pickRatePercent": 8.1,
-      "games": 580093,
+      "games": 674730,
       "popularItems": [
         {
           "name": "Infinity Edge",
@@ -563,10 +737,10 @@ window.META_TFT_DATA = {
     },
     "Mel": {
       "tier": "A",
-      "avgPlace": 4.26,
+      "avgPlace": 4.27,
       "winRatePercent": 13.5,
       "pickRatePercent": 21.9,
-      "games": 1564951,
+      "games": 1823438,
       "popularItems": [
         {
           "name": "Void Staff",
@@ -595,7 +769,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.29,
       "winRatePercent": 11.1,
       "pickRatePercent": 19.4,
-      "games": 1384240,
+      "games": 1611188,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -623,8 +797,8 @@ window.META_TFT_DATA = {
       "tier": "A",
       "avgPlace": 4.33,
       "winRatePercent": 14.8,
-      "pickRatePercent": 9.1,
-      "games": 653825,
+      "pickRatePercent": 9.2,
+      "games": 765947,
       "popularItems": [
         {
           "name": "Infinity Edge",
@@ -635,12 +809,12 @@ window.META_TFT_DATA = {
           "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
         },
         {
-          "name": "Last Whisper",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
-        },
-        {
           "name": "Deathblade",
           "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_deathblade.png"
+        },
+        {
+          "name": "Last Whisper",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
         },
         {
           "name": "Striker's Flail",
@@ -652,8 +826,8 @@ window.META_TFT_DATA = {
       "tier": "A",
       "avgPlace": 4.34,
       "winRatePercent": 14.9,
-      "pickRatePercent": 17.5,
-      "games": 1248439,
+      "pickRatePercent": 17.4,
+      "games": 1446094,
       "popularItems": [
         {
           "name": "Sterak's Gage",
@@ -680,9 +854,9 @@ window.META_TFT_DATA = {
     "Locke": {
       "tier": "A",
       "avgPlace": 4.35,
-      "winRatePercent": 10.1,
+      "winRatePercent": 10.2,
       "pickRatePercent": 9.4,
-      "games": 668909,
+      "games": 779893,
       "popularItems": [
         {
           "name": "Thief's Gloves",
@@ -706,41 +880,12 @@ window.META_TFT_DATA = {
         }
       ]
     },
-    "Olaf": {
-      "tier": "A",
-      "avgPlace": 4.35,
-      "winRatePercent": 11.9,
-      "pickRatePercent": 22.1,
-      "games": 1578200,
-      "popularItems": [
-        {
-          "name": "Thief's Gloves",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
-        },
-        {
-          "name": "Guinsoo's Rageblade",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
-        },
-        {
-          "name": "Gargoyle Stoneplate",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
-        },
-        {
-          "name": "Infinity Edge",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_infinityedge.png"
-        },
-        {
-          "name": "Giant's Belt",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_component_giantsbelt.png"
-        }
-      ]
-    },
     "Kayle": {
       "tier": "A",
       "avgPlace": 4.35,
       "winRatePercent": 10.4,
       "pickRatePercent": 7.8,
-      "games": 559779,
+      "games": 652189,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -764,12 +909,41 @@ window.META_TFT_DATA = {
         }
       ]
     },
+    "Olaf": {
+      "tier": "A",
+      "avgPlace": 4.35,
+      "winRatePercent": 11.9,
+      "pickRatePercent": 22.1,
+      "games": 1842413,
+      "popularItems": [
+        {
+          "name": "Thief's Gloves",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
+        },
+        {
+          "name": "Guinsoo's Rageblade",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
+        },
+        {
+          "name": "Gargoyle Stoneplate",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+        },
+        {
+          "name": "Infinity Edge",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_infinityedge.png"
+        },
+        {
+          "name": "Giant's Belt",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_component_giantsbelt.png"
+        }
+      ]
+    },
     "Tibbers": {
       "tier": "A",
       "avgPlace": 4.36,
-      "winRatePercent": 12.5,
+      "winRatePercent": 12.4,
       "pickRatePercent": 4.5,
-      "games": 318796,
+      "games": 372139,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -796,9 +970,9 @@ window.META_TFT_DATA = {
     "Thresh": {
       "tier": "A",
       "avgPlace": 4.37,
-      "winRatePercent": 14.0,
+      "winRatePercent": 14.1,
       "pickRatePercent": 9.6,
-      "games": 688686,
+      "games": 795459,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -827,7 +1001,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.38,
       "winRatePercent": 12.1,
       "pickRatePercent": 5.9,
-      "games": 418378,
+      "games": 488112,
       "popularItems": [
         {
           "name": "Spear of Shojin",
@@ -851,41 +1025,12 @@ window.META_TFT_DATA = {
         }
       ]
     },
-    "Nasus": {
-      "tier": "B",
-      "avgPlace": 4.4,
-      "winRatePercent": 14.9,
-      "pickRatePercent": 14.6,
-      "games": 1046259,
-      "popularItems": [
-        {
-          "name": "Spirit Visage",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
-        },
-        {
-          "name": "Warmog's Armor",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
-        },
-        {
-          "name": "Gargoyle Stoneplate",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
-        },
-        {
-          "name": "Crownguard",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
-        },
-        {
-          "name": "Steadfast Heart",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_steadfastheart.png"
-        }
-      ]
-    },
     "Aphelios": {
       "tier": "B",
       "avgPlace": 4.4,
       "winRatePercent": 12.2,
-      "pickRatePercent": 8.1,
-      "games": 576399,
+      "pickRatePercent": 8.0,
+      "games": 666782,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -909,12 +1054,41 @@ window.META_TFT_DATA = {
         }
       ]
     },
+    "Nasus": {
+      "tier": "B",
+      "avgPlace": 4.4,
+      "winRatePercent": 14.9,
+      "pickRatePercent": 14.6,
+      "games": 1218173,
+      "popularItems": [
+        {
+          "name": "Spirit Visage",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
+        },
+        {
+          "name": "Warmog's Armor",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
+        },
+        {
+          "name": "Gargoyle Stoneplate",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+        },
+        {
+          "name": "Crownguard",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
+        },
+        {
+          "name": "Steadfast Heart",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_steadfastheart.png"
+        }
+      ]
+    },
     "Lucian": {
       "tier": "B",
       "avgPlace": 4.41,
       "winRatePercent": 13.8,
-      "pickRatePercent": 17.8,
-      "games": 1273147,
+      "pickRatePercent": 17.9,
+      "games": 1487829,
       "popularItems": [
         {
           "name": "Last Whisper",
@@ -938,41 +1112,12 @@ window.META_TFT_DATA = {
         }
       ]
     },
-    "K'Sante": {
-      "tier": "B",
-      "avgPlace": 4.41,
-      "winRatePercent": 14.1,
-      "pickRatePercent": 37.8,
-      "games": 2702658,
-      "popularItems": [
-        {
-          "name": "Gargoyle Stoneplate",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
-        },
-        {
-          "name": "Spirit Visage",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
-        },
-        {
-          "name": "Thief's Gloves",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
-        },
-        {
-          "name": "Protector's Vow",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png"
-        },
-        {
-          "name": "Evenshroud",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_evenshroud.png"
-        }
-      ]
-    },
     "Leona": {
       "tier": "B",
-      "avgPlace": 4.42,
+      "avgPlace": 4.41,
       "winRatePercent": 14.7,
-      "pickRatePercent": 32.3,
-      "games": 2307966,
+      "pickRatePercent": 32.2,
+      "games": 2679263,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -996,12 +1141,41 @@ window.META_TFT_DATA = {
         }
       ]
     },
+    "K'Sante": {
+      "tier": "B",
+      "avgPlace": 4.42,
+      "winRatePercent": 14.1,
+      "pickRatePercent": 37.7,
+      "games": 3135188,
+      "popularItems": [
+        {
+          "name": "Gargoyle Stoneplate",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+        },
+        {
+          "name": "Spirit Visage",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
+        },
+        {
+          "name": "Thief's Gloves",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
+        },
+        {
+          "name": "Protector's Vow",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png"
+        },
+        {
+          "name": "Evenshroud",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_evenshroud.png"
+        }
+      ]
+    },
     "Kai'Sa": {
       "tier": "B",
       "avgPlace": 4.43,
-      "winRatePercent": 14.6,
+      "winRatePercent": 14.5,
       "pickRatePercent": 8.3,
-      "games": 591226,
+      "games": 693234,
       "popularItems": [
         {
           "name": "Guinsoo's Rageblade",
@@ -1029,8 +1203,8 @@ window.META_TFT_DATA = {
       "tier": "B",
       "avgPlace": 4.43,
       "winRatePercent": 12.3,
-      "pickRatePercent": 7.2,
-      "games": 518372,
+      "pickRatePercent": 7.3,
+      "games": 604508,
       "popularItems": [
         {
           "name": "Rabadon's Deathcap",
@@ -1058,8 +1232,8 @@ window.META_TFT_DATA = {
       "tier": "B",
       "avgPlace": 4.44,
       "winRatePercent": 12.9,
-      "pickRatePercent": 16.1,
-      "games": 1151152,
+      "pickRatePercent": 16.2,
+      "games": 1348804,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -1088,7 +1262,7 @@ window.META_TFT_DATA = {
       "avgPlace": 4.44,
       "winRatePercent": 13.3,
       "pickRatePercent": 6.0,
-      "games": 429244,
+      "games": 501862,
       "popularItems": [
         {
           "name": "Gargoyle Stoneplate",
@@ -1112,41 +1286,12 @@ window.META_TFT_DATA = {
         }
       ]
     },
-    "Shyvana": {
-      "tier": "B",
-      "avgPlace": 4.45,
-      "winRatePercent": 11.5,
-      "pickRatePercent": 11.2,
-      "games": 800780,
-      "popularItems": [
-        {
-          "name": "Gargoyle Stoneplate",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
-        },
-        {
-          "name": "Spirit Visage",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
-        },
-        {
-          "name": "Warmog's Armor",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
-        },
-        {
-          "name": "Crownguard",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
-        },
-        {
-          "name": "Protector's Vow",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png"
-        }
-      ]
-    },
     "Ashe": {
       "tier": "B",
-      "avgPlace": 4.45,
+      "avgPlace": 4.44,
       "winRatePercent": 7.8,
       "pickRatePercent": 4.4,
-      "games": 312482,
+      "games": 364259,
       "popularItems": [
         {
           "name": "Infinity Edge",
@@ -1170,12 +1315,41 @@ window.META_TFT_DATA = {
         }
       ]
     },
+    "Shyvana": {
+      "tier": "B",
+      "avgPlace": 4.45,
+      "winRatePercent": 11.5,
+      "pickRatePercent": 11.3,
+      "games": 937513,
+      "popularItems": [
+        {
+          "name": "Gargoyle Stoneplate",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+        },
+        {
+          "name": "Spirit Visage",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
+        },
+        {
+          "name": "Warmog's Armor",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
+        },
+        {
+          "name": "Crownguard",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
+        },
+        {
+          "name": "Protector's Vow",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png"
+        }
+      ]
+    },
     "Ahri": {
       "tier": "B",
       "avgPlace": 4.46,
       "winRatePercent": 13.9,
-      "pickRatePercent": 10.7,
-      "games": 761737,
+      "pickRatePercent": 10.6,
+      "games": 881839,
       "popularItems": [
         {
           "name": "Jeweled Gauntlet",
@@ -1186,12 +1360,12 @@ window.META_TFT_DATA = {
           "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
         },
         {
-          "name": "Striker's Flail",
-          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_strikersflail.png"
-        },
-        {
           "name": "Rabadon's Deathcap",
           "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap.png"
+        },
+        {
+          "name": "Striker's Flail",
+          "imageUrl": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_strikersflail.png"
         },
         {
           "name": "Blue Buff",
